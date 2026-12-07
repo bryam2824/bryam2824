@@ -45,7 +45,7 @@ Programador junior en Python | Tecnólogo en Contabilidad y Finanzas, me pasiona
   />
 </p>
 
-## Últimas actulizaciones
+## Ultimas actulizaciones
 <!-- LATEST_REPOS_START -->
 - https://github.com/bryam2824/CURSO-IA - Sin descripción
 - https://github.com/bryam2824/bryam2824 - Sin descripción
