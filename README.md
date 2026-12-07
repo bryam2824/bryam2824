@@ -15,7 +15,7 @@
 
 ## Sobre mí
 
-Me apasionan el análisis de datos, la tecnología y el aprendizaje continuo. Me interesa transformar datos en información útil y comunicar hallazgos de forma clara.
+Programador junior en Python | Tecnólogo en Contabilidad y Finanzas, me pasiona la tecnología y el aprendizaje continuo. Me interesa transformar datos en información útil y comunicar hallazgos de forma clara.
 
 ## Áreas de interés
 
