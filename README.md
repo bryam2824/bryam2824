@@ -14,7 +14,7 @@
 
 ## Sobre mí
 
-Programador junior | Tecnólogo en Contabilidad y Finanzas, me apasiona la tecnología y el aprendizaje continuo. Me interesa transformar datos en información útil y comunicar hallazgos de forma clara.
+Programador junior | Tecnólogo en Contabilidad y Finanzas, me apasionan la tecnología y el aprendizaje continuo. Me interesa transformar datos en información útil y comunicar hallazgos de forma clara.
 
 ## Áreas de interés
 
@@ -56,7 +56,7 @@ Programador junior | Tecnólogo en Contabilidad y Finanzas, me apasiona la tecno
 - [Escríbeme](mailto:bryam.galvis@outlook.es?subject=Oportunidad%20laboral&body=Hola%20Bryam,%20me%20gustar%C3%ADa%20contactarte%20por...)
 - [LinkedIn](https://www.linkedin.com/in/bryam-galvis)
 
-Abierto a oportunidades de aprendizaje, colaboración y proyectos relacionados con análisis de datos y tecnología.
+Abierto a oportunidades de aprendizaje, colaboración y proyectos relacionados con programador junior y tecnología.
 
 <p align="center">
   <img
