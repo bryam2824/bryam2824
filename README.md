@@ -6,8 +6,8 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=EFBF04&center=true&vCenter=true&width=600&lines=An%C3%A1lisis+preciso,;soluciones+%C3%A1giles."
-    alt="**Programador junior en Python · Tecnólogo en Contabilidad y Finanzas**"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=EFBF04&center=true&vCenter=true&width=600&lines=**Programador+junior+en+Python · Tecn%C3%ologo+en Contabilidad+y+Finanzas**."
+    alt="**Programador junior en Python · Tecn%C3%ologo en Contabilidad y Finanzas**"
   />
 </p>
 
