@@ -7,7 +7,7 @@
 <p align="center">
   <img
     src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=EFBF04&center=true&vCenter=true&width=600&lines=An%C3%A1lisis+preciso,;soluciones+%C3%A1giles."
-    alt="Apasionado por el análisis de datos; aprendiendo y creando proyectos"
+    alt="**Programador junior en Python · Tecnólogo en Contabilidad y Finanzas**"
   />
 </p>
 
@@ -19,11 +19,10 @@ Programador junior en Python | Tecnólogo en Contabilidad y Finanzas, me pasiona
 
 ## Áreas de interés
 
-- Análisis y visualización de datos
-- Python, Pandas y NumPy
-- SQL y modelado de datos
-- Power BI y storytelling con datos
-- Gestión y liderazgo de proyectos
+- Desarrollo backend con Python
+- Automatización de procesos 
+- Análisis de datos con SQL, Pandas y Power BI (en aprendizaje)
+- Desarrollo de asistentes con MCP
 
 ## Tecnologías y herramientas
 
