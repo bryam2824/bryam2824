@@ -6,15 +6,15 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=EFBF04&center=true&vCenter=true&width=600&lines=Programador+Junior+en+Python;Tecnólogo+en+Contabilidad+y+Finanzas"
-    alt="Programador Junior en Python | Tecnólogo en Contabilidad y Finanzas"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=EFBF04&center=true&vCenter=true&width=600&lines=Programador+Junior;Tecnólogo+en+Contabilidad+y+Finanzas"
+    alt="Programador Junior | Tecnólogo en Contabilidad y Finanzas"
   />
 </p>
 # Bryam M. Galvis
 
 ## Sobre mí
 
-Programador junior en Python | Tecnólogo en Contabilidad y Finanzas, me pasiona la tecnología y el aprendizaje continuo. Me interesa transformar datos en información útil y comunicar hallazgos de forma clara.
+Programador junior | Tecnólogo en Contabilidad y Finanzas, me apasiona la tecnología y el aprendizaje continuo. Me interesa transformar datos en información útil y comunicar hallazgos de forma clara.
 
 ## Áreas de interés
 
@@ -45,9 +45,9 @@ Programador junior en Python | Tecnólogo en Contabilidad y Finanzas, me pasiona
   />
 </p>
 
-## Ultimas actulizaciones
+## Últimas actualizaciones
 <!-- LATEST_REPOS_START -->
-- https://github.com/bryam2824/CURSO-IA - Sin descripción
+- https://github.com/bryam2824/analisis-dengue - Sin descripción
 - https://github.com/bryam2824/bryam2824 - Sin descripción
 <!-- LATEST_REPOS_END -->
 
