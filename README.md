@@ -47,7 +47,7 @@ Programador junior | Tecnólogo en Contabilidad y Finanzas, me apasionan la tecn
 
 ## Últimas actualizaciones
 <!-- LATEST_REPOS_START -->
-- https://github.com/bryam2824/analisis-dengue - Sin descripción
+- https://github.com/bryam2824/analisis-dengue - Sistema de vigilancia, detección y análisis de dengue en Python: API local en FastAPI, integración con Telegram y entrenamiento con XGBoost. Proyecto social experimental; no reemplaza el diagnóstico médico.
 - https://github.com/bryam2824/bryam2824 - Sin descripción
 <!-- LATEST_REPOS_END -->
 
